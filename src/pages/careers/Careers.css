@@ -1,0 +1,71 @@
+/* ===== Careers Section ===== */
+.careers_pas {
+  padding: 60px 40px;
+  background: #ffffff;
+}
+
+.careers_pas .container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.careers_cards {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* ===== Single career card ===== */
+.careers_box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #f2f4f6;
+  border-radius: 8px;
+  padding: 28px 32px;
+}
+
+/* Job title */
+.careers_box h4 {
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #495567;
+  margin: 0 0 6px;
+}
+
+/* Location */
+.careers_box p {
+  font-size: 0.88rem;
+  color: #7a8799;
+  margin: 0;
+}
+
+/* Apply button override (MUI Button) */
+.careers_box .MuiButton-contained {
+  background-color: #f5b800 !important;
+  color: #ffffff !important;
+  font-family: 'Courier New', Courier, monospace !important;
+  font-size: 0.85rem !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.08em !important;
+  padding: 12px 40px !important;
+  border-radius: 4px !important;
+  box-shadow: none !important;
+  text-transform: capitalize !important;
+  transition: background 0.2s ease !important;
+}
+
+.careers_box .MuiButton-contained:hover {
+  background-color: #d9a300 !important;
+  box-shadow: none !important;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 520px) {
+  .careers_box {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+}

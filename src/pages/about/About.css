@@ -1,0 +1,167 @@
+.value_section {
+  padding: 80px 40px;
+  text-align: center;
+  background: #ffffff;
+}
+.value_section h1 {
+  margin-bottom: 60px;
+}
+
+.value_cards {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 48px;
+  flex-wrap: wrap;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.value_box {
+  flex: 1 1 260px;
+  max-width: 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+}
+
+.value_box img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.value_box:hover img {
+  transform: scale(1.04);
+}
+
+.value_box .number {
+  width: 56px;
+  height: 56px;
+  background-color: #f5b800;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #2b2b2b;
+  margin-top: -28px;
+  position: relative;
+  z-index: 1;
+  box-shadow: 0 4px 14px rgba(245, 184, 0, 0.4);
+}
+
+.value_box h2 {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #2b2b2b;
+  margin: 14px 0 10px;
+}
+
+.value_box p {
+  font-size: 0.88rem;
+  line-height: 1.7;
+  color: #888888;
+  max-width: 240px;
+}
+
+/* / */
+.faqs_section {
+  padding: 60px 40px;
+  background: #ffffff;
+}
+
+.faqs_section .container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.faqs {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #2b2b2b;
+  margin-bottom: 40px;
+  letter-spacing: 0.02em;
+}
+
+.faqrowone,
+.faqrowtwo {
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;
+  margin-bottom: 20px;
+}
+
+.faqtitle {
+  min-width: 180px;
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: #2b2b2b;
+  padding-top: 16px;
+}
+
+.faqright,
+.faq_titleright {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.slectone,
+.rowtwo_top,
+.rowtop_box,
+.rowrbottom,
+.rehulation_title {
+  background: #f2f4f6;
+  border-radius: 6px;
+  padding: 20px 24px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.slectone:hover,
+.rowtwo_top:hover,
+.rowtop_box:hover,
+.rowrbottom:hover,
+.rehulation_title:hover {
+  background: #e8eaed;
+}
+
+.selctone_name {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.slectone h3,
+.rowtwo_top h3,
+.rowtop_box h3,
+.rowrbottom h3,
+.rehulation_title h3 {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #2b2b2b;
+  margin: 0;
+}
+
+.rowtwo_top p,
+.rowtop_box p,
+.rehulation_title p {
+  display: none;
+}
+
+.slectone p,
+.rowrbottom p {
+  font-size: 0.82rem;
+  line-height: 1.7;
+  color: #666666;
+  margin: 10px 0 0;
+}

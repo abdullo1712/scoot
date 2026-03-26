@@ -1,0 +1,20 @@
+.about11 {
+  height: 200px;
+  background-image: url(/public/imgs/Bitmap2.png);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  margin-bottom: 100px;
+}
+.about11 .info {
+  display: flex;
+  align-items: center;
+  padding: 65px 30px;
+}
+.about11 .info h1 {
+  font-weight: 700;
+  font-size: 56px;
+  line-height: 56px;
+  letter-spacing: -2.5px;
+  color: white;
+}
